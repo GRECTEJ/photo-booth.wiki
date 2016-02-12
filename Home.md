@@ -14,3 +14,8 @@ amazon cankit
 active
 
 look at currency is it CAD or USD
+
+we also need to look at printer options
+
+here is an article for touch screen
+https://www.baldengineer.com/raspberry-pi-gui-tutorial.html
